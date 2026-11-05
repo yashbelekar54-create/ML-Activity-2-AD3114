@@ -1,0 +1,5 @@
+metric,value,interpretation
+MAE,1840491.7904749317,Average absolute prediction error (INR)
+MSE,5583122181238.028,Average squared prediction error (INR squared)
+RMSE,2362863.1321424497,Square root of MSE; error in INR
+R-squared,0.7840805093557084,Relative fit compared with a mean-prediction baseline
