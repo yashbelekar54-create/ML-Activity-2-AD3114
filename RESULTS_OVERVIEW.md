@@ -1,12 +1,5 @@
 # Results overview (generated from included CSV files)
 
-## Activity 1
-- Raw dataset: 522 rows × 9 columns.
-- Prepared dataset: 520 rows × 14 columns.
-- Raw missing values: 99 cells (before the invalid-value check).
-- Prepared dataset missing values: 0.
-- Prepared dataset duplicate rows: 0.
-- Output: `Activity_1_Dataset_Preparation/outputs/student_learning_habits_prepared.csv`.
 
 ## Activity 2
 - Raw dataset: 721 rows × 8 columns.
