@@ -6,16 +6,6 @@ This folder contains two independently organized practical activities prepared a
 
 ```text
 CIE2_ML_Activities/
-├── README.md
-├── Activity_1_Dataset_Preparation/
-│   ├── README.md
-│   ├── Activity_1_Dataset_Preparation.ipynb
-│   ├── data/
-│   │   └── student_learning_habits_raw.csv
-│   └── outputs/
-│       ├── student_learning_habits_prepared.csv
-│       ├── missing_values_before_cleaning.csv
-│       └── *.png
 └── Activity_2_House_Price_Prediction/
     ├── README.md
     ├── Activity_2_House_Price_Prediction.ipynb
